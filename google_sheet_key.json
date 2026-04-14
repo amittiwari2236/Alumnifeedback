@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "zinc-citron-434514-g9",
+  "private_key_id": "85c207c0f414edc881af814ad1daef1e8d2b2980",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDBmO+v2eu+krdr\nUpCQyZ8vOt0qK9KymnxHs8m1GEPOFagtodDDjpqDMM679Eeu5KXpm/4iZ5V0Sp/u\nM7E3GHN814SoAYi6neEyCbBeZ1d2/+8lJGPP13J2qtBUn1E5MXOhzgCnhQC+Og8+\nnCu8Rsjp/0SovuBMzxTqSiiAx6JMQ5ZfxAVm9pBkXM30+04xE1CEeVPjeymsZ3cE\nyB2/l5KmvN4ABT+JF+1qWsrnTVc3QMMhANeI1JumRtZs2ZK1JxtYcVDYotqYiuQb\nXgab9JL7LSTrs+Eb14l68FOq8P/I7rz/Pn2jrs13q6GRhTH0h0ZXu0B4OjZNodo1\nwkIjpt47AgMBAAECggEABWeFDWYqeBP1bdgMtBYEzRc6FFLL23OHk6LXtyf5wJeH\nLdruDn99HbtvkfykQaQdY5OYuRImMGxi4Y3s3QpgMvR7Pgto6zi8EB8IHuKIpQhI\n/0LwTF2J0vk6vpoB9PRF85biGssSNb0+LrPCXsulES8wlftaHJrNTSsLzWiFRday\ntp60PJinwHndfTOT0YuAzS4WcfaIy3z3wCXx+68FWeJQyYU3Tqdum592gG9JSdu3\nfpq0sougFu96sY6OPPEylAj3n7MyY/BC3V+21ga8JO6CNA8zef5PH8DzxKM3+6zV\niwTwIc9sVDGksNclWTkRYGedF2DuiAJJ65bgUUuGMQKBgQDu27z3Tm8lgFU4WIMf\nRNckq0RnLo6pevxEOzSMIubLfC2ibtf6dm3c0SHhCIqYhyy3IgOqt362iww9OJqK\nB/FI42PH84wtMgEKvu5Lbbq4vjjBlptk6dLRZ6deO1kYoGdxJS08CA5HdVqGjVdl\nxIxkXIEla47a7JWRbY/YCWebywKBgQDPfawfDh6P4jG1Oc9tGqV9QvBFn94NTugx\nBaYFYp6VFcG5GzdeaxDgPtF9FvjL0iZ31hoHNi3bO5zhZwFshCZtU3arS0MFrUBY\nDD8Bq81iOcjr0tXN0RPiiPReXrvZClRU5dL3exX5bx2Oz08BGVK+g2ETkHqsnbt8\nORP+MX9ZUQKBgGp/9Wh7Q1mAN/8wj/5QLnE+H/i1rIxqtrIhh9N3+FoAW0SSkaAu\nT9vmL2nr6ggKNWjONL5YpJn1s5ZUd6tV0UKDiMjtkbHRGt/Us+FT4q5eumWupki/\nbO1Lfzen1JkDZDvxrJKYsO0xqRRXTwGkOkjBah/qLj70v9eg90MHJngzAoGBAIYH\nqg2Nc1SCSpXEOCdEFS5q9QYklK2IERjJi0rjP4kSOsc1u3h0NLyGF5B0LFaM82hp\nlvqdltWNFnPLs/HDE4d/aKKRxUN/fJbjojeUIOGYbh9XW+DNc8jbqu7ixvkWYQ9O\nPg67JaCwlClR5LjTAM4r06NtqrCiWx+NR0rl8lthAoGAFkYBu9TTu6g5wooF6yUY\nVIAbVfvXJnIRp2RvqMPaxxmGE2k8NmRBjpTXyCWL+NJvgULG9PQJu5F+by1V9Ur7\nGx6UNvk0MU6DDTrSV5yltgxlFmnPGKxc7Y3JwWAEgBfV7H1SbkBcVVwkfe8bnBO6\nCqKkcdUDWqqv9LnqFaf1Ayc=\n-----END PRIVATE KEY-----\n",
+  "client_email": "admission-form@zinc-citron-434514-g9.iam.gserviceaccount.com",
+  "client_id": "102598466526125960704",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/admission-form%40zinc-citron-434514-g9.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
